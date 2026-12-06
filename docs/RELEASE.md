@@ -34,7 +34,7 @@ The Playwright suite exercises first visit, template replacement, real determini
 
 Axe checks WCAG 2 A/AA and WCAG 2.1 AA rules at **375, 768, 1024, and 1440 pixels**, plus a completed debugger/inspector view. There were no violations in those checks. Eight saved screenshots cover the four initial layouts and real running/queued, stopped, completed/skipped, and failed states. Time-dependent text is masked in execution snapshots; node and run states are genuine backend output.
 
-Visual baselines are macOS/Chromium-specific. The browser CI job uses `macos-14`; Linux/Windows need separately reviewed baselines. CI configuration has been updated but has not run on GitHub for these unpushed changes. Desktop editing starts above 900 pixels; compact layouts are intentional workflow viewers. Manual screen-reader testing and additional browser engines are not claimed.
+Visual baselines are macOS/Chromium-specific. The browser CI job uses `macos-26`; Linux/Windows need separately reviewed baselines. CI configuration has been updated but has not run on GitHub for these unpushed changes. Desktop editing starts above 900 pixels; compact layouts are intentional workflow viewers. Manual screen-reader testing and additional browser engines are not claimed.
 
 ### Reproduce browser checks
 
